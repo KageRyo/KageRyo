@@ -27,11 +27,14 @@ My main interests include **Software Engineering, Backend / Platform Engineering
 
 I build and maintain open-source tools for data processing, validation, and developer workflows. I also contribute bug fixes, features, and tests to upstream projects.
 
-**[KServe](https://github.com/kserve/kserve)** — Kubernetes-based model serving
+**[KServe](https://github.com/kserve/kserve)** — Kubernetes-based model serving · 3 merged code PRs
 
-- **[PR #4687](https://github.com/kserve/kserve/pull/4687) · Merged** — Fixed logging configuration behavior to respect user-defined handlers.
-- **[PR #4919](https://github.com/kserve/kserve/pull/4919) · Open** — Addressed hostname validation issues in RawDeployment mode.
-- **[PR #5198](https://github.com/kserve/kserve/pull/5198) · Open** — Proposed `runtimeClassName` support for ServingRuntime configurations.
+- **[PR #5198](https://github.com/kserve/kserve/pull/5198) · Merged feature** — Added `runtimeClassName` support to ServingRuntimePodSpec and WorkerSpec for GPU-specific and isolated container runtimes.
+- **[PR #4919](https://github.com/kserve/kserve/pull/4919) · Merged fix** — Fixed RawDeployment InferenceService reconciliation failures caused by overlong DNS labels when ingress creation is disabled. DNS validation still applies when ingress creation is enabled.
+- **[PR #4687](https://github.com/kserve/kserve/pull/4687) · Merged fix** — Preserved user-configured logging handlers in the Python SDK.
+- **[PR #5450](https://github.com/kserve/kserve/pull/5450) · Open test PR** — Adds regression coverage for Helm storage resource overrides.
+
+Two documentation PRs also merged in `kserve/community`: [Traditional Chinese Code of Conduct link (#82)](https://github.com/kserve/community/pull/82) and [documentation link fixes (#84)](https://github.com/kserve/community/pull/84).
 
 Other open-source tools I maintain include [LineageGuard](https://github.com/KageRyo/LineageGuard), [EvidenceMatrix](https://github.com/KageRyo/EvidenceMatrix), [EntityLinkage](https://github.com/KageRyo/EntityLinkage), and [TWDisaster](https://github.com/KageRyo/TWDisaster).
 
