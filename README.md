@@ -7,11 +7,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kageryo/)
 [![Email](https://img.shields.io/badge/Email-Contact-6B7280?style=flat-square)](mailto:kageryo@coderyo.com)
 
-> 💼 **Seeking 2027 opportunities** — New Grad, Pre-hire, and R&D Substitute Service (研發替代役) roles in Taiwan, as well as remote opportunities, primarily in Software Engineering across Backend / Platform, Systems, and Data & ML Systems (MLOps).
+> **Looking for 2027 roles:** New Grad, Pre-hire, and R&D Substitute Service (研發替代役) positions in Taiwan, or remote roles. I focus on software engineering for backend and platform, systems, and data and ML systems (MLOps).
 
 ## About Me
 
-I'm currently pursuing a Master's degree in **Computer Science and Information Engineering at National Chung Cheng University (CCU)**, Taiwan.
+I'm a master's student in **Computer Science and Information Engineering at National Chung Cheng University (CCU)**, Taiwan.
 
 I build **backend services, data pipelines, and infrastructure for software and ML systems**. My experience spans industry internships, research projects, Linux server administration, open-source development, and teaching assistant roles for Software Engineering and System Programming (taught in English).
 
@@ -19,19 +19,19 @@ My main interests include **Software Engineering, Backend / Platform Engineering
 
 ## What I Work On
 
-- **⚙️ Backend & Platform Engineering** — Developing APIs, database-backed services, data integration workflows, and maintainable backend systems across industry and research projects.
-- **🖥️ Systems & Infrastructure** — Managing Linux servers, containerized services, CI/CD pipelines, monitoring, deployment environments, and infrastructure troubleshooting.
-- **📊 Data & ML Systems** — Building systems involving machine learning workflows, time-series and geospatial data, spatial databases, simulation pipelines, and digital-twin applications.
+- **Backend and platform:** APIs, database-backed services, and data integration for industry and research projects.
+- **Systems and infrastructure:** Linux servers, containers, CI/CD pipelines, deployment environments, monitoring, and troubleshooting.
+- **Data and ML systems:** machine learning workflows, time-series and geospatial data, spatial databases, simulation pipelines, and digital twins.
 
 ## Open-Source Contributions
 
 I build and maintain open-source tools for data processing, validation, and developer workflows. I also contribute bug fixes, features, and tests to upstream projects.
 
-**[KServe](https://github.com/kserve/kserve)** — Kubernetes-based model serving · 3 merged code PRs
+**[KServe](https://github.com/kserve/kserve)**: Kubernetes-based model serving, 3 merged code PRs
 
-- **[PR #5198](https://github.com/kserve/kserve/pull/5198) · Merged feature** — Added `runtimeClassName` support to ServingRuntimePodSpec and WorkerSpec for GPU-specific and isolated container runtimes.
-- **[PR #4919](https://github.com/kserve/kserve/pull/4919) · Merged fix** — Fixed RawDeployment InferenceService reconciliation failures caused by overlong DNS labels when ingress creation is disabled. DNS validation still applies when ingress creation is enabled.
-- **[PR #4687](https://github.com/kserve/kserve/pull/4687) · Merged fix** — Preserved user-configured logging handlers in the Python SDK.
+- **[PR #5198](https://github.com/kserve/kserve/pull/5198) · Merged feature:** Added `runtimeClassName` support to ServingRuntimePodSpec and WorkerSpec for GPU-specific and isolated container runtimes.
+- **[PR #4919](https://github.com/kserve/kserve/pull/4919) · Merged fix:** Fixed RawDeployment InferenceService reconciliation failures caused by overlong DNS labels when ingress creation is disabled. DNS validation still applies when ingress creation is enabled.
+- **[PR #4687](https://github.com/kserve/kserve/pull/4687) · Merged fix:** Preserved user-configured logging handlers in the Python SDK.
 
 Other open-source tools I maintain include [LineageGuard](https://github.com/KageRyo/LineageGuard), [EvidenceMatrix](https://github.com/KageRyo/EvidenceMatrix), [EntityLinkage](https://github.com/KageRyo/EntityLinkage), and [TWDisaster](https://github.com/KageRyo/TWDisaster).
 
